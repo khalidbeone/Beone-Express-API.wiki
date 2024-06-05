@@ -1,5 +1,5 @@
 FORMAT: 1A
-HOST: http://beone.com.sa/api/v1
+HOST: https://beone.com.sa/api/v1
 <br>
 REPO : [https://github.com/khalidbeone/Beone-Express-API](https://github.com/khalidbeone/Beone-Express-API)
 <br>
